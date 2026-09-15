@@ -143,5 +143,5 @@ Me interesa especialmente el desarrollo frontend, la creación de componentes re
 ## Contacto
 
 - GitHub: [@PatriciaON](https://github.com/PatriciaON)
-- LinkedIn: [Patricia ON](https://www.linkedin.com/in/patricia-on/))
+- LinkedIn: [Patricia ON](https://www.linkedin.com/in/patricia-on/)
 - Portfolio: [Ver portfolio](https://patricia-orzaiz-portfolio.patiwiki.chatgpt.site/#inicio)
